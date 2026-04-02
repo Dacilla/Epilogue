@@ -48,7 +48,7 @@ The goal is a lightweight, native-feeling Android client using Material Design 3
 
 ```bash
 # Clone the repo
-git clone <repo-url>
+git clone https://github.com/Dacilla/Epilogue.git
 cd epilogue
 
 # Install dependencies
